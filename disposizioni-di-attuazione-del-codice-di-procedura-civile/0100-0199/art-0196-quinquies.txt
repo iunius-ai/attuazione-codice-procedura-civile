@@ -1,0 +1,6 @@
+Art. 196-quinquies.
+(Dell'atto del processo redatto in formato elettronico). L'atto del processo redatto in formato elettronico dal magistrato o dal personale degli uffici giudiziari e degli uffici notificazioni, esecuzioni e protesti e' depositato telematicamente nel fascicolo informatico.
+In caso di atto formato da organo collegiale l'originale del provvedimento e' sottoscritto con firma digitale anche dal presidente.
+Quando l'atto e' redatto dal cancelliere o dal segretario dell'ufficio giudiziario questi vi appone la propria firma digitale e ne effettua il deposito nel fascicolo informatico.
+Se il provvedimento del magistrato e' in formato cartaceo, il cancelliere o il segretario dell'ufficio giudiziario ne estrae copia informatica secondo quanto previsto dalla normativa anche regolamentare e provvede a depositarlo nel fascicolo informatico.
+Se il provvedimento di correzione di cui all'articolo 288 del codice e' redatto in formato elettronico, il cancelliere forma un documento informatico contenente la copia del provvedimento corretto e del provvedimento di correzione, lo sottoscrive digitalmente e lo inserisce nel fascicolo informatico.

@@ -2,6 +2,7 @@ Art. 36.
 (Fascicoli di cancelleria).
 Il cancelliere deve formare un fascicolo per ogni affare del proprio ufficio, anche quando la formazione di esso non e' prevista espressamente dalla legge.
 Ogni fascicolo riceve la numerazione del ruolo generale sotto la quale e' iscritto l'affare.
-Sulla copertina di ogni fascicolo sono indicati l'ufficio, la sezione alla quale appartiene il giudice incaricato dell'affare e il giudice stesso, le parti, i rispettivi difensori muniti di procura e l'oggetto.
+Ogni fascicolo contiene l'indicazione dell'ufficio, della sezione alla quale appartiene il giudice incaricato dell'affare e del giudice stesso, delle parti, dei rispettivi difensori muniti di procura e dell'oggetto e l'indice degli atti inseriti nel fascicolo con l'indicazione della natura e della data di ciascuno di essi. Gli atti sono inseriti nel fascicolo in ordine cronologico.
 Nella facciata interna della copertina e' contenuto l'indice degli atti inseriti nel fascicolo con l'indicazione della natura e della data di ciascuno di essi.
 Gli atti sono inseriti nel fascicolo in ordine cronologico e muniti di un numero progressivo corrispondente a quello risultante dall'indice.
+La tenuta e conservazione del fascicolo informatico equivale alla tenuta e conservazione del fascicolo d'ufficio su supporto cartaceo, fermi restando gli obblighi di conservazione dei documenti originali unici su supporto cartaceo previsti dal codice dell'amministrazione digitale di cui al decreto legislativo 7 marzo 2005, n. 82, e dalla disciplina processuale vigente.
