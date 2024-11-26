@@ -1,4 +1,4 @@
 Art. 77.
-(Ritiro del fascicolo di parte).
-Per ritirare il proprio fascicolo a norma dell'articolo 169 del codice, la parte deve fare istanza con ricorso al giudice istruttore. Il ricorso e il decreto di autorizzazione sono inseriti dal cancelliere nel fascicolo d'ufficio.
-In calce al decreto il cancelliere fa scrivere la dichiarazione di ritiro del fascicolo e annota la restituzione di esso.
+(Ritiro del fascicolo cartaceo di parte)..
+Per ritirare il proprio fascicolo cartaceo a norma dell'articolo 169 del codice, la parte deve fare istanza al giudice istruttore, che provvede con decreto.
+Il cancelliere annota nel fascicolo informatico il ritiro del fascicolo di parte e la sua restituzione.

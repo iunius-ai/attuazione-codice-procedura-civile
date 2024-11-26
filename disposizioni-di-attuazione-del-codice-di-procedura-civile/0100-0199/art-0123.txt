@@ -1,4 +1,4 @@
 Art. 123.
-(Avviso d'impugnazione alla cancelleria).
-L'ufficiale giudiziario che ha notificato un atto d'impugnazione deve darne immediatamente avviso scritto al cancelliere del giudice che ha pronunciato la sentenza impugnata.
-Il cancelliere deve fare annotazione dell'impugnazione sull'originale della sentenza.
+(Avviso d'impugnazione alla cancelleria)..
+L'ufficiale giudiziario che ha notificato un atto d'impugnazione deposita immediatamente copia dell'atto nel fascicolo d'ufficio contenente il provvedimento impugnato.
+Il cancelliere annota nel fascicolo informatico la proposizione dell'impugnazione.
